@@ -1,11 +1,11 @@
-![make.fun contest](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)
-![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/icandoitone/makefun-best-roguelike-deckbuilder-game-20261212-1600-01/rank.svg)
-![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/icandoitone/makefun-best-roguelike-deckbuilder-game-20261212-1600-01/reward.svg)
+[![make.fun](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![rank](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/icandoitone/makefun-best-roguelike-deckbuilder-game-20261212-1600-01/rank.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
+[![reward](https://make.fun/badge/best-roguelike-deckbuilder-game-20261212-1600/icandoitone/makefun-best-roguelike-deckbuilder-game-20261212-1600-01/reward.svg)](https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600?utm_source=github&utm_medium=readme&utm_campaign=best-roguelike-deckbuilder-game-20261212-1600)
 
 # 🏮 Lanternfall — a tide-witch roguelike deckbuilder
 
 Entered in the make.fun contest **best-roguelike-deckbuilder-game-20261212-1600**:
-https://make.fun/c/best-roguelike-deckbuilder-game-20261212-1600
+https://make.fun/bounty/best-roguelike-deckbuilder-game-20261212-1600
 
 You are the tide-witch, climbing a drowned lighthouse-clocktower with a deck of
 tide-and-lantern cards. Twelve floors of branching rooms — battles, elites, a
